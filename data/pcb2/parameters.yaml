@@ -1,0 +1,41 @@
+case_id: pcb2
+case: pcb2_random
+outer_bounds_m:
+- [-0.065, -0.015, -0.042]
+- [0.065, 0.035, 0.042]
+base_shape: [20, 20, 12]
+subdivision: 4
+mean_inlet_velocity_m_s: 0.11737
+density_kg_m3: 1.2
+dynamic_viscosity_Pa_s: 1.8e-05
+specific_heat_J_kgK: 1000.0
+fluid_conductivity_W_m_K: 0.026
+inlet_temperature_K: 300.0
+openfoam:
+  linear_fraction: 0.95
+  max_iterations: 3000
+geometry:
+- name: PCB
+  bounds_m:
+  - [-0.0455, 0.0, -0.028]
+  - [0.0455, 0.0025, 0.028]
+  power_W: 0.0
+  conductivity_W_m_K: 6.5
+- name: D01
+  bounds_m:
+  - [0.013, 0.0025, 0.007]
+  - [0.039, 0.005, 0.021]
+  power_W: 0.681
+  conductivity_W_m_K: 26.562
+- name: D02
+  bounds_m:
+  - [-0.0195, 0.0025, 0.0]
+  - [-0.0065, 0.01, 0.007]
+  power_W: 0.585
+  conductivity_W_m_K: 21.147
+- name: D03
+  bounds_m:
+  - [-0.039, 0.0025, -0.021]
+  - [-0.013, 0.005, -0.014]
+  power_W: 1.265
+  conductivity_W_m_K: 15.054

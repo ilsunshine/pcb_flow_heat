@@ -1,0 +1,8 @@
+# External solver for --backend openfoam: OpenCFD v1906 (simpleFoam, checkMesh).
+# Configure separately on Linux/WSL or use the native Windows serial runtime.
+# Python 3.10, FVM data generation and CSV export
+numpy==1.26.4
+scipy==1.15.2
+h5py==3.11.0
+pandas==2.1.1
+PyYAML==6.0.3

@@ -1,0 +1,4 @@
+# Tested on CPython 3.10, Windows x64, PyTorch 2.5.1 (CUDA 11.8 or CPU)
+-r data/requirements.txt
+matplotlib==3.10.9
+torch==2.5.1

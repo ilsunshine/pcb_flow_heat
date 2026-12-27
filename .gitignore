@@ -1,0 +1,49 @@
+# Python and local tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# Runs, external reference archives and generated datasets
+/results/
+/runs/
+/tmp/
+generated/
+/data/openfoam_archive/
+/data/openfoam_h2/
+*.csv
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.log
+*.tmp
+
+# Physical inputs and paired models included with the two examples
+!/data/pcb1/case.h5
+!/data/pcb2/case.h5
+!/weights/pcb1/flow.pt
+!/weights/pcb1/coupled.pt
+!/weights/pcb2/flow.pt
+!/weights/pcb2/coupled.pt
+
+# Local development, review material and additional fixtures
+/report/
+/tests/
+/SHA256SUMS.txt
+/data/coarse_test.yaml
+/data/coarse_two.yaml
+/data/check_grid.py
+/src/steady_audit.py
+*.md
+!/README.md
+!/data/README.md
